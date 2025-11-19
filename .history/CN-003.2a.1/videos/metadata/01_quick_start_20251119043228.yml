@@ -1,0 +1,173 @@
+# Video Metadata: Quick Start Guide
+
+title: "CN-003.2a.1 — Quick Start Guide"
+duration: "05:23"
+date: "2025-11-19"
+difficulty: "Beginner"
+prerequisites: "None"
+
+speakers:
+  - name: "Narrator"
+    role: "Voice-over"
+    attribution: "Anonymous"
+    consent_signed: true
+
+topics:
+  - "Installation"
+  - "First run"
+  - "Dry-run mode"
+  - "Terminal basics"
+
+accessibility:
+  captions:
+    - language: "English"
+      format: "SRT"
+      manually_corrected: true
+  transcript:
+    - language: "English"
+      format: "Markdown"
+      includes_timestamps: true
+      includes_visual_descriptions: true
+  audio_description:
+    available: true
+    format: "Separate audio track"
+  screen_reader_tested:
+    - "NVDA (Windows)"
+    - "JAWS (Windows)"
+    - "VoiceOver (macOS)"
+
+ethical_risk_note: |
+  This video includes terminal commands and technical installation steps.
+  Viewers unfamiliar with command-line interfaces may experience anxiety.
+  The video assumes basic computer literacy but provides slow, step-by-step
+  instructions with pauses.
+
+mitigation:
+  - "Opt-out language in introduction"
+  - "Text-based README available as alternative"
+  - "Pause points clearly indicated"
+  - "Support resources linked in description"
+  - "Captions and transcripts for accessibility"
+
+consent:
+  all_participants_signed: true
+  consent_forms_archived: true
+  consent_form_location: "videos/consent_forms/2025-11-19_narrator.pdf"
+  distribution_scope: "Public"
+  withdrawal_deadline: "30 days from publication"
+
+privacy:
+  pii_removed: true
+  synthetic_data_only: true
+  screen_recording_sanitized: true
+  neutral_environment: true
+
+license:
+  video_content: "CC BY-SA 4.0"
+  code_shown: "MIT"
+  documentation_shown: "CC BY-SA 4.0"
+
+distribution:
+  platforms:
+    - name: "YouTube"
+      url: "https://youtube.com/watch?v=[TBD]"
+      visibility: "Public"
+      download_enabled: true
+    - name: "Vimeo"
+      url: "https://vimeo.com/[TBD]"
+      visibility: "Public"
+      download_enabled: true
+  download_urls:
+    - format: "MP4 (1080p)"
+      url: "https://example.org/videos/01_quick_start_1080p.mp4"
+      size: "127 MB"
+    - format: "MP4 (720p)"
+      url: "https://example.org/videos/01_quick_start_720p.mp4"
+      size: "68 MB"
+    - format: "WebM (1080p)"
+      url: "https://example.org/videos/01_quick_start_1080p.webm"
+      size: "95 MB"
+
+files:
+  script: "videos/scripts/01_quick_start.md"
+  transcript: "videos/transcripts/01_quick_start.md"
+  captions:
+    - "videos/captions/01_quick_start.srt"
+    - "videos/captions/01_quick_start.vtt"
+  audio_description: "videos/audio_descriptions/01_quick_start_ad.mp3"
+  consent_forms:
+    - "videos/consent_forms/2025-11-19_narrator.pdf"
+
+technical:
+  resolution: "1920x1080"
+  frame_rate: 30
+  codec:
+    video: "H.264"
+    audio: "AAC"
+  bitrate:
+    video: 5000  # kbps
+    audio: 192   # kbps
+  color_space: "sRGB"
+  audio:
+    sample_rate: 48000  # Hz
+    channels: 2  # Stereo
+    peak_level: -3  # dB
+
+chapters:
+  - time: "0:00"
+    title: "Intro Slate"
+  - time: "0:05"
+    title: "Introduction"
+  - time: "0:35"
+    title: "Prerequisites"
+  - time: "1:15"
+    title: "Download"
+  - time: "2:00"
+    title: "Installation"
+  - time: "3:15"
+    title: "First Run"
+  - time: "4:30"
+    title: "Conclusion"
+  - time: "4:55"
+    title: "Outro Slate"
+
+review:
+  script_reviewed:
+    technical_reviewer: "[Name]"
+    ethics_reviewer: "[Name]"
+    date: "2025-11-19"
+  video_reviewed:
+    technical_reviewer: "[Name TBD]"
+    ethics_reviewer: "[Name TBD]"
+    date: "TBD"
+  approved_for_publication: false
+
+related_videos:
+  previous: null
+  next:
+    - title: "Understanding the Output"
+      script: "videos/scripts/02_understanding_output.md"
+      status: "Planned"
+  series: "Beginner Series"
+
+analytics:
+  track_views: false  # Privacy-first: no analytics
+  track_engagement: false
+  comments_enabled: true
+  comments_moderated: true
+
+support_resources:
+  included_in_description: true
+  resources:
+    - "988 Suicide & Crisis Lifeline: 988 or 988lifeline.org"
+    - "Crisis Text Line: Text HOME to 741741"
+    - "Project Contact: [Org inbox]"
+
+notes: |
+  First video in Beginner Series. Designed for viewers with no prior
+  quantum physics or Python experience. Emphasizes safe defaults and
+  ethical use. Next video should build on this foundation by explaining
+  the output in detail.
+
+version: "1.0"
+last_updated: "2025-11-19"

@@ -1,0 +1,19 @@
+{
+  "default": true,
+  "MD013": false,
+  "MD024": false,
+  "MD033": false,
+  "MD034": false,
+  "MD041": false,
+  "MD036": false,
+  "MD032": {
+    "ul_single": false,
+    "ul_multi": false,
+    "ol_single": false,
+    "ol_multi": false
+  },
+  "MD022": {
+    "lines_above": 1,
+    "lines_below": 0
+  }
+}
